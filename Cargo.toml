@@ -1,0 +1,21 @@
+[package]
+name = "relit"
+version = "0.1.0"
+edition = "2021"
+description = "Regular expression literals for Rust."
+
+authors = ["Miguel Young de la Sota <mcyoung@mit.edu>"]
+homepage = "https://github.com/mcy/relit"
+repository = "https://github.com/mcy/relit"
+keywords = ["regex", "macro"]
+
+license = "Apache-2.0"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+litrs = "1.0.0"
+regex = "1.12.3"
+regex-syntax = "0.8.10"
+sha2 = "0.10.9"
